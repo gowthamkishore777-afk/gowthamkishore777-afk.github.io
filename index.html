@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gowtham Kishore S | AI &amp; ML Enthusiast | Portfolio</title>
+  <meta name="description" content="Portfolio of Gowtham Kishore S, a Computer Science student specializing in AI, Machine Learning and Computer Vision." />
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================================================== -->
+  <!-- SCROLL PROGRESS BAR (fills up as user scrolls the page) -->
+  <!-- ==================================================== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ==================================================== -->
+  <!-- CUSTOM ANIMATED CURSOR (desktop only, optional) -->
+  <!-- ==================================================== -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+  <!-- ==================================================== -->
+  <!-- NAVIGATION BAR -->
+  <!-- ==================================================== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="logo">Gowtham<span class="logo-dot">.</span></a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Menu Button (Mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ==================================================== -->
+  <!-- HERO SECTION -->
+  <!-- ==================================================== -->
+  <section class="hero" id="hero">
+
+    <!-- Animated gradient background -->
+    <div class="hero-bg-gradient"></div>
+
+    <!-- Floating background shapes -->
+    <div class="floating-shapes" aria-hidden="true">
+      <span class="shape shape-1"></span>
+      <span class="shape shape-2"></span>
+      <span class="shape shape-3"></span>
+      <span class="shape shape-4"></span>
+    </div>
+
+    <!-- Floating particles container (populated by JS) -->
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <p class="hero-greeting fade-up">Hello, I'm</p>
+      <h1 class="hero-name fade-up" style="--delay: 0.1s">Gowtham Kishore S</h1>
+
+      <h2 class="hero-role fade-up" style="--delay: 0.2s">
+        <span id="typedText"></span><span class="cursor-blink">|</span>
+      </h2>
+
+      <p class="hero-intro fade-up" style="--delay: 0.3s">
+        Passionate Computer Science student with a strong interest in Artificial Intelligence,
+        Machine Learning, Computer Vision, and Software Development. I enjoy building
+        real-world applications and continuously learning new technologies.
+      </p>
+
+      <div class="hero-buttons fade-up" style="--delay: 0.4s">
+        <a href="#contact" class="btn btn-primary btn-glow">
+          <span>Hire Me</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </a>
+        <a href="assets/resume/Gowtham_Kishore_Resume.pdf" class="btn btn-outline" download>
+          <span>Download Resume</span>
+          <i class="fa-solid fa-download"></i>
+        </a>
+      </div>
+
+      <div class="hero-socials fade-up" style="--delay: 0.5s">
+        <a href="https://github.com/gowthamkishore777-afk" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/gowtham-kishore-s-2367a132b" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:gowthamkishore777@gmail.com" class="social-icon" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        </div>
+    </div>
+
+    <!-- Scroll down indicator -->
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-mouse">
+        <span class="scroll-wheel"></span>
+      </span>
+      <span class="scroll-text">Scroll Down</span>
+    </a>
+  </section>
+
+  <!-- ==================================================== -->
+  <!-- ABOUT ME SECTION -->
+  <!-- ==================================================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get To Know Me</span>
+        <h2 class="section-title">About Me</h2>
+        <span class="section-divider"></span>
+      </div>
+
+      <div class="about-grid">
+        <!-- Profile Image -->
+        <div class="about-image reveal fade-left">
+          <div class="about-image-wrapper">
+            <div class="about-image-placeholder">
+              <img src="assets/images/profile.jpg" alt="Gowtham Kishore S" />
+            </div>
+            <div class="about-image-glow"></div>
+          </div>
+        </div>
+
+        <!-- About Text + Stats -->
+        <div class="about-text reveal fade-right">
+          <h3>CSBS Undergrad | AI/ML &amp; Analytics Enthusiast</h3>
+          <p>
+            I'm <strong>Gowtham Kishore S</strong>, a 3rd-year Computer Science and Business
+            Systems student at <strong>Rajalakshmi Institute of Technology</strong>, drawn to
+            analytics, artificial intelligence, machine learning, and computer vision. I enjoy
+            turning concepts into practical, real-world solutions by breaking down complex
+            challenges and exploring new tools along the way.
+          </p>
+          <p>
+            Right now, I'm looking for an internship where I can gain hands-on industry
+            experience, create measurable value, and keep growing. Driven by curiosity,
+            teamwork, adaptability, and continuous learning, I'm excited to tackle fresh
+            challenges and build meaningful systems.
+          </p>
+
+          <!-- Statistics Cards -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-number" data-target="5">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="10">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Skills</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="365">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Days Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== -->
+  <!-- SKILLS SECTION -->
+  <!-- ==================================================== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My Skills</h2>
+        <span class="section-divider"></span>
+      </div>
+
+            <!-- Programming -->
+      <div class="skills-category reveal fade-up">
+        <h3 class="skills-category-title"><i class="fa-solid fa-code"></i> Programming</h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-brands fa-python skill-icon"></i>
+              <span class="skill-name">Python</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-database skill-icon"></i>
+              <span class="skill-name">SQL</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-brands fa-html5 skill-icon"></i>
+              <span class="skill-name">HTML</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-brands fa-js skill-icon"></i>
+              <span class="skill-name">JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-sitemap skill-icon"></i>
+              <span class="skill-name">DSA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI & ML -->
+      <div class="skills-category reveal fade-up">
+        <h3 class="skills-category-title"><i class="fa-solid fa-brain"></i> AI &amp; ML</h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-robot skill-icon"></i>
+              <span class="skill-name">Machine Learning</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-eye skill-icon"></i>
+              <span class="skill-name">Computer Vision</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-cubes skill-icon"></i>
+              <span class="skill-name">Python Libraries</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-layer-group skill-icon"></i>
+              <span class="skill-name">Deep Learning</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-chart-line skill-icon"></i>
+              <span class="skill-name">ML Models</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-wand-magic-sparkles skill-icon"></i>
+              <span class="skill-name">Gen AI Fundamentals</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="skills-category reveal fade-up">
+        <h3 class="skills-category-title"><i class="fa-solid fa-screwdriver-wrench"></i> Tools</h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-laptop-code skill-icon"></i>
+              <span class="skill-name">VS Code</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-brands fa-github skill-icon"></i>
+              <span class="skill-name">GitHub</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-file-excel skill-icon"></i>
+              <span class="skill-name">MS Excel / Word</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-comment-dots skill-icon"></i>
+              <span class="skill-name">Claude</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-gem skill-icon"></i>
+              <span class="skill-name">Gemini</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other Skills -->
+      <div class="skills-category reveal fade-up">
+        <h3 class="skills-category-title"><i class="fa-solid fa-lightbulb"></i> Other Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-microchip skill-icon"></i>
+              <span class="skill-name">AI Assisted Development</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-terminal skill-icon"></i>
+              <span class="skill-name">Prompt Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="skills-category reveal fade-up">
+        <h3 class="skills-category-title"><i class="fa-solid fa-users"></i> Soft Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-people-group skill-icon"></i>
+              <span class="skill-name">Teamwork</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-puzzle-piece skill-icon"></i>
+              <span class="skill-name">Problem Solving</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-flag skill-icon"></i>
+              <span class="skill-name">Leadership</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-clock skill-icon"></i>
+              <span class="skill-name">Time Management</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-top">
+              <i class="fa-solid fa-graduation-cap skill-icon"></i>
+              <span class="skill-name">Aspiring Learner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== -->
+  <!-- PROJECTS SECTION -->
+  <!-- ==================================================== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <span class="section-divider"></span>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project Card 1: Satellite Image Classification -->
+        <article class="project-card reveal zoom-in">
+          <div class="project-image">
+            <div class="project-image-placeholder">
+              <img src="assets/images/satellite.png" alt="Satellite image classification results" />
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Satellite Image Classification</h3>
+            <p class="project-description">
+              A deep learning model that sorts satellite images into 4 classes (cloudy, desert, green area, water), served through a production-style prediction service.
+            </p>
+
+            <ul class="project-features">
+              <li><i class="fa-solid fa-check"></i> MobileNetV2 transfer learning</li>
+              <li><i class="fa-solid fa-check"></i> 99.8% accuracy on 825 test images</li>
+              <li><i class="fa-solid fa-check"></i> FastAPI prediction service</li>
+              <li><i class="fa-solid fa-check"></i> Out-of-distribution detection</li>
+              <li><i class="fa-solid fa-check"></i> Grad-CAM explanations via Celery</li>
+              <li><i class="fa-solid fa-check"></i> Prometheus metrics</li>
+            </ul>
+
+            <div class="tech-badges">
+              <span class="badge">Python</span>
+              <span class="badge">TensorFlow/Keras</span>
+              <span class="badge">FastAPI</span>
+              <span class="badge">Celery</span>
+              <span class="badge">Docker</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 2: KernelMart -->
+        <article class="project-card reveal zoom-in">
+          <div class="project-image">
+            <div class="project-image-placeholder">
+              <img src="assets/images/kernelmart.png" alt="KernelMart recommendation system" />
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">KernelMart: ML Product Recommendation System</h3>
+            <p class="project-description">
+              A two-stage recommender. Vector search finds candidate products, then LightGBM models rank them by likely clicks and purchases.
+            </p>
+
+            <ul class="project-features">
+              <li><i class="fa-solid fa-check"></i> Vector search over product embeddings</li>
+              <li><i class="fa-solid fa-check"></i> Click AUC 0.76, purchase AUC 0.83 (simulated data)</li>
+              <li><i class="fa-solid fa-check"></i> MMR diversity re-ranking</li>
+              <li><i class="fa-solid fa-check"></i> Exploration toggle</li>
+              <li><i class="fa-solid fa-check"></i> JWT-protected admin API</li>
+              <li><i class="fa-solid fa-check"></i> Latency metrics endpoint</li>
+            </ul>
+
+            <div class="tech-badges">
+              <span class="badge">Python</span>
+              <span class="badge">FastAPI</span>
+              <span class="badge">LightGBM</span>
+              <span class="badge">Qdrant</span>
+              <span class="badge">Redis</span>
+              <span class="badge">Docker</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 3: PowerHouse Analytics -->
+        <article class="project-card reveal zoom-in">
+          <div class="project-image">
+            <div class="project-image-placeholder">
+              <img src="assets/images/powerhouse.png" alt="PowerHouse Analytics dashboard" />
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">PowerHouse Analytics: Data Analytics Web Platform</h3>
+            <p class="project-description">
+              A full-stack web app where users log in securely, upload CSV datasets and get automated profiling, statistics and charts.
+            </p>
+
+            <ul class="project-features">
+              <li><i class="fa-solid fa-check"></i> Secure JWT login</li>
+              <li><i class="fa-solid fa-check"></i> Descriptive statistics and correlations</li>
+              <li><i class="fa-solid fa-check"></i> Outlier detection</li>
+              <li><i class="fa-solid fa-check"></i> K-Means clustering</li>
+              <li><i class="fa-solid fa-check"></i> Missing-value and duplicate cleanup</li>
+              <li><i class="fa-solid fa-check"></i> Interactive charts, tested on 500K rows</li>
+            </ul>
+
+            <div class="tech-badges">
+              <span class="badge">Python</span>
+              <span class="badge">FastAPI</span>
+              <span class="badge">scikit-learn</span>
+              <span class="badge">Next.js</span>
+              <span class="badge">SQL</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 4: Enterprise MCP Tool-Calling Agent -->
+        <article class="project-card reveal zoom-in">
+          <div class="project-image">
+            <div class="project-image-placeholder">
+              <img src="assets/images/mcpagent.png" alt="Enterprise MCP tool-calling agent" />
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Enterprise MCP Tool-Calling Agent</h3>
+            <p class="project-description">
+              A secure AI agent that works with a sales database and documents through MCP tools, with guardrails against destructive queries and prompt injection.
+            </p>
+
+            <ul class="project-features">
+              <li><i class="fa-solid fa-check"></i> Read-only SQL tool over DuckDB</li>
+              <li><i class="fa-solid fa-check"></i> Document-search tool</li>
+              <li><i class="fa-solid fa-check"></i> Blocks destructive queries</li>
+              <li><i class="fa-solid fa-check"></i> Role-based data restriction</li>
+              <li><i class="fa-solid fa-check"></i> 5-step budget circuit breaker</li>
+              <li><i class="fa-solid fa-check"></i> Redis idempotency, tracing, 9 tests</li>
+            </ul>
+
+            <div class="tech-badges">
+              <span class="badge">Python</span>
+              <span class="badge">LangGraph</span>
+              <span class="badge">MCP</span>
+              <span class="badge">DuckDB</span>
+              <span class="badge">Redis</span>
+              <span class="badge">OpenTelemetry</span>
+              <span class="badge">Docker</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== -->
+  <!-- EDUCATION SECTION (Timeline) -->
+  <!-- ==================================================== -->
+  <section class="education" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Education</h2>
+        <span class="section-divider"></span>
+      </div>
+
+      <div class="timeline">
+          <div class="timeline-item reveal fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024 &ndash; 2028 (3rd Year)</span>
+            <h3>B.Tech in Computer Science and Business Systems (CSBS)</h3>
+            <h4>Rajalakshmi Institute of Technology &bull; CGPA: 7.6</h4>
+            <p>
+              Building a strong foundation in core computer science, data structures,
+              algorithms, and business systems, with a specialized focus on data analytics,
+              artificial intelligence, and machine learning.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Higher Secondary &amp; Secondary Education</span>
+            <h3>Higher Secondary Certificate</h3>
+            <h4>Computer Science &amp; Mathematics &bull; Class XII: 79% | Class X: 89%</h4>
+            <p>
+              Developed strong analytical and mathematical fundamentals alongside early
+              programming skills in computer science.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Internship &amp; Workshop</span>
+            <h3>AI/ML Intern &amp; Data Analytics Workshop</h3>
+            <h4>Pumo Technovation &bull; IIT Madras Research Park</h4>
+            <p>
+              Completed an 1 month AI/ML internship at Pumo Technovation (Nov-Dec 2026) and participated in the
+              Data Analytics Workshop by Techgyan Technologies at IIT Madras Research Park
+              (May 2025), gaining hands-on practical exposure.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== -->
+  <!-- CONTACT SECTION -->
+  <!-- ==================================================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact Me</h2>
+        <span class="section-divider"></span>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal fade-left">
+          <p class="contact-intro">
+            I'm currently open to internship opportunities in Software Engineering and
+            AI/ML. Feel free to reach out &mdash; I'd love to hear from you!
+          </p>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:gowthamkishore777@gmail.com">gowthamkishore777@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+91 8056347365">+91 8056347365</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/gowtham-kishore-s-2367a132b" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/gowtham-kishore-s-2367a132b</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/gowthamkishore777-afk" target="_blank" rel="noopener noreferrer">https://github.com/gowthamkishore777-afk</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span>Chennai, Tamil Nadu, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form reveal fade-right" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            <span class="form-error" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            <span class="form-error" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+            <span class="form-error" id="subjectError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-glow btn-full">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== -->
+  <!-- FOOTER -->
+  <!-- ==================================================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <a href="#hero" class="logo">Gowtham<span class="logo-dot">.</span></a>
+
+      <div class="footer-socials">
+        <a href="https://github.com/gowthamkishore777-afk" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/gowtham-kishore-s-2367a132b" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:gowthamkishore777@gmail.com" class="social-icon" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Gowtham Kishore S. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
